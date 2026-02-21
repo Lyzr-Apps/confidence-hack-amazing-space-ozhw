@@ -1,0 +1,56 @@
+{
+  "agent_name": "Script Director Agent",
+  "agent_id": "6999586bcfb4f05aa49ea8b2",
+  "description": "Crafts a complete scene-by-scene video script including timings, visual scene descriptions, voiceover text, text overlays, audio direction, and production notes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "title": "string",
+      "total_duration": "string",
+      "scenes": [
+        {
+          "scene_number": "number",
+          "time_range": "string",
+          "visual_description": "string",
+          "voiceover_text": "string",
+          "text_overlay": "string",
+          "audio_direction": "string"
+        }
+      ],
+      "production_notes": {
+        "mood": "string",
+        "music_style": "string",
+        "editing_techniques": [
+          "string"
+        ],
+        "thumbnail_tips": "string"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "title": "Script title",
+      "total_duration": "Total duration range",
+      "scenes": [
+        {
+          "scene_number": 0,
+          "time_range": "Time range for the scene",
+          "visual_description": "Visual description of the scene",
+          "voiceover_text": "Voiceover narration text",
+          "text_overlay": "On-screen text overlay",
+          "audio_direction": "Audio and music direction"
+        }
+      ],
+      "production_notes": {
+        "mood": "Overall mood and aesthetic direction",
+        "music_style": "Recommended music style",
+        "editing_techniques": [
+          "sample string"
+        ],
+        "thumbnail_tips": "Tips for thumbnail/cover frame"
+      }
+    }
+  }
+}

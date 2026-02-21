@@ -1,0 +1,23 @@
+{
+  "app_name": "Braineeter Content Studio",
+  "pattern": "manager-subagent",
+  "created_at": "2026-02-21",
+  "agent_ids": {
+    "research_agent": "6999586bcfb4f05aa49ea8b0",
+    "script_agent": "6999586bcfb4f05aa49ea8b2",
+    "caption_agent": "6999586cf43190cdde8496ed",
+    "manager_agent": "6999589dfc4ac560ff18644c"
+  },
+  "manager_agent_id": "6999589dfc4ac560ff18644c",
+  "managed_agents": [
+    {"agent_id": "6999586bcfb4f05aa49ea8b0", "name": "Psychology Research Agent", "role": "sub_agent"},
+    {"agent_id": "6999586bcfb4f05aa49ea8b2", "name": "Script Director Agent", "role": "sub_agent"},
+    {"agent_id": "6999586cf43190cdde8496ed", "name": "Caption Optimizer Agent", "role": "sub_agent"}
+  ],
+  "response_schemas": {
+    "research_agent": "response_schemas/psychology_research_agent_response.json",
+    "script_agent": "response_schemas/script_director_agent_response.json",
+    "caption_agent": "response_schemas/caption_optimizer_agent_response.json",
+    "manager_agent": "response_schemas/content_orchestrator_response.json"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "agent_name": "Caption Optimizer Agent",
+  "agent_id": "6999586cf43190cdde8496ed",
+  "description": "Generates platform-optimized captions, hooks, and hashtag sets tailored for short-form video social platforms",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "primary_caption": "string",
+      "alternative_captions": [
+        "string"
+      ],
+      "hook_line": "string",
+      "hashtags": {
+        "high_volume": [
+          "string"
+        ],
+        "niche": [
+          "string"
+        ],
+        "trending": [
+          "string"
+        ],
+        "platform_specific": [
+          "string"
+        ]
+      },
+      "posting_tips": {
+        "best_time": "string",
+        "series_potential": "string",
+        "engagement_prompt": "string"
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "primary_caption": "Main caption text",
+      "alternative_captions": [
+        "sample string"
+      ],
+      "hook_line": "Short hook line for the post",
+      "hashtags": {
+        "high_volume": [
+          "sample string"
+        ],
+        "niche": [
+          "sample string"
+        ],
+        "trending": [
+          "sample string"
+        ],
+        "platform_specific": [
+          "sample string"
+        ]
+      },
+      "posting_tips": {
+        "best_time": "Best time to post",
+        "series_potential": "Content series potential",
+        "engagement_prompt": "Engagement prompt suggestion"
+      }
+    }
+  }
+}

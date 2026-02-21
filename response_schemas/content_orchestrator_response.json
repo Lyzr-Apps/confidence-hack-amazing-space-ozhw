@@ -1,0 +1,152 @@
+{
+  "agent_name": "Content Orchestrator",
+  "agent_id": "6999589dfc4ac560ff18644c",
+  "description": "Coordinates research, scriptwriting, and caption generation sub-agents; aggregates outputs into a unified video script package",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "research": {
+        "definition": "string",
+        "key_studies": [
+          {
+            "title": "string",
+            "finding": "string",
+            "year": "string"
+          }
+        ],
+        "real_world_examples": [
+          "string"
+        ],
+        "misconceptions": [
+          "string"
+        ],
+        "suggested_hooks": [
+          "string"
+        ],
+        "summary": "string"
+      },
+      "script": {
+        "title": "string",
+        "total_duration": "string",
+        "scenes": [
+          {
+            "scene_number": "number",
+            "time_range": "string",
+            "visual_description": "string",
+            "voiceover_text": "string",
+            "text_overlay": "string",
+            "audio_direction": "string"
+          }
+        ],
+        "production_notes": {
+          "mood": "string",
+          "music_style": "string",
+          "editing_techniques": [
+            "string"
+          ],
+          "thumbnail_tips": "string"
+        }
+      },
+      "caption": {
+        "primary_caption": "string",
+        "alternative_captions": [
+          "string"
+        ],
+        "hook_line": "string",
+        "hashtags": {
+          "high_volume": [
+            "string"
+          ],
+          "niche": [
+            "string"
+          ],
+          "trending": [
+            "string"
+          ],
+          "platform_specific": [
+            "string"
+          ]
+        },
+        "posting_tips": {
+          "best_time": "string",
+          "series_potential": "string",
+          "engagement_prompt": "string"
+        }
+      }
+    }
+  },
+  "example_response": {
+    "result": {
+      "research": {
+        "definition": "Clear definition of the psychological concept",
+        "key_studies": [
+          {
+            "title": "sample string",
+            "finding": "sample string",
+            "year": "sample string"
+          }
+        ],
+        "real_world_examples": [
+          "sample string"
+        ],
+        "misconceptions": [
+          "sample string"
+        ],
+        "suggested_hooks": [
+          "sample string"
+        ],
+        "summary": "sample string"
+      },
+      "script": {
+        "title": "sample string",
+        "total_duration": "sample string",
+        "scenes": [
+          {
+            "scene_number": 0,
+            "time_range": "sample string",
+            "visual_description": "sample string",
+            "voiceover_text": "sample string",
+            "text_overlay": "sample string",
+            "audio_direction": "sample string"
+          }
+        ],
+        "production_notes": {
+          "mood": "sample string",
+          "music_style": "sample string",
+          "editing_techniques": [
+            "sample string"
+          ],
+          "thumbnail_tips": "sample string"
+        }
+      },
+      "caption": {
+        "primary_caption": "sample string",
+        "alternative_captions": [
+          "sample string"
+        ],
+        "hook_line": "sample string",
+        "hashtags": {
+          "high_volume": [
+            "sample string"
+          ],
+          "niche": [
+            "sample string"
+          ],
+          "trending": [
+            "sample string"
+          ],
+          "platform_specific": [
+            "sample string"
+          ]
+        },
+        "posting_tips": {
+          "best_time": "sample string",
+          "series_potential": "sample string",
+          "engagement_prompt": "sample string"
+        }
+      }
+    }
+  }
+}

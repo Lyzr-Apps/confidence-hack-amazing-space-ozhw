@@ -1,0 +1,52 @@
+{
+  "agent_name": "Psychology Research Agent",
+  "agent_id": "6999586bcfb4f05aa49ea8b0",
+  "description": "Researches the given psychological concept to provide accurate definitions, studies, and real-world examples for script grounding",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "definition": "string",
+      "key_studies": [
+        {
+          "title": "string",
+          "finding": "string",
+          "year": "string"
+        }
+      ],
+      "real_world_examples": [
+        "string"
+      ],
+      "misconceptions": [
+        "string"
+      ],
+      "suggested_hooks": [
+        "string"
+      ],
+      "summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "definition": "Clear definition of the psychological concept",
+      "key_studies": [
+        {
+          "title": "Study title",
+          "finding": "Key finding from the study",
+          "year": "Year of the study"
+        }
+      ],
+      "real_world_examples": [
+        "sample string"
+      ],
+      "misconceptions": [
+        "sample string"
+      ],
+      "suggested_hooks": [
+        "sample string"
+      ],
+      "summary": "Brief research summary"
+    }
+  }
+}
